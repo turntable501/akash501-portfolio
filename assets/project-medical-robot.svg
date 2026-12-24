@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Autonomous medical delivery robot schematic">
+  <defs>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#94A3B8" stroke-opacity=".1"/></pattern>
+    <style>
+      .t{font-family:"IBM Plex Mono",monospace;font-size:12px;fill:#94A3B8;letter-spacing:1px}
+      .b{fill:#101827;stroke:#3B82F6;stroke-width:1.6}
+      .c{fill:none;stroke:#06B6D4;stroke-width:1.6}
+      .d{stroke-dasharray:5 5}
+    </style>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <text x="24" y="32" class="t">AUTONOMOUS MEDICAL DELIVERY ROBOT</text>
+  <text x="24" y="50" class="t" opacity=".7">ESP32 · A* PATHFINDING · RFID · ULTRASONIC</text>
+
+  <!-- route -->
+  <path class="c d" d="M70 360H190V250H330V330H500V210H700" stroke-opacity=".55"/>
+  <circle cx="190" cy="250" r="4" fill="#06B6D4"/><circle cx="330" cy="330" r="4" fill="#06B6D4"/><circle cx="500" cy="210" r="4" fill="#06B6D4"/>
+  <text x="80" y="345" class="t">START</text><text x="652" y="200" class="t">TARGET</text>
+
+  <!-- robot body -->
+  <rect class="b" x="300" y="140" width="160" height="120" rx="14"/>
+  <rect x="316" y="156" width="128" height="62" rx="8" fill="#0C1424" stroke="#06B6D4" stroke-opacity=".5"/>
+  <text x="380" y="186" text-anchor="middle" class="t">MEDICAL</text>
+  <text x="380" y="204" text-anchor="middle" class="t">PAYLOAD</text>
+  <rect x="330" y="228" width="100" height="20" rx="4" fill="#0C1424" stroke="#3B82F6"/>
+  <text x="380" y="243" text-anchor="middle" class="t">ESP32</text>
+  <circle cx="340" cy="276" r="22" fill="none" stroke="#3B82F6" stroke-width="2"/><circle cx="340" cy="276" r="7" fill="#3B82F6"/>
+  <circle cx="420" cy="276" r="22" fill="none" stroke="#3B82F6" stroke-width="2"/><circle cx="420" cy="276" r="7" fill="#3B82F6"/>
+  <!-- sensor waves -->
+  <path class="c" d="M470 170q24 20 0 40M484 162q34 28 0 56" stroke-opacity=".6"/>
+  <text x="476" y="152" class="t">ULTRASONIC</text>
+  <!-- rfid tag -->
+  <rect x="236" y="158" width="46" height="34" rx="5" fill="none" stroke="#06B6D4"/>
+  <path class="c" d="M248 168v14m8-18v22m8-16v10" />
+  <text x="214" y="150" class="t">RFID</text>
+
+  <!-- dashboard -->
+  <rect x="586" y="96" width="164" height="92" rx="8" class="b"/>
+  <path d="M586 120h164" stroke="#3B82F6" stroke-opacity=".6"/>
+  <circle cx="598" cy="108" r="3" fill="#06B6D4"/><circle cx="610" cy="108" r="3" fill="#3B82F6"/>
+  <path d="M602 168l26-18 22 8 26-26 24 12 26-22" fill="none" stroke="#06B6D4" stroke-width="2"/>
+  <text x="602" y="182" class="t">WEB DASHBOARD</text>
+  <path class="c d" d="M470 150H586" stroke-opacity=".5"/>
+</svg>

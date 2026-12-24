@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Automatic aircraft landing gear mechanism schematic">
+  <defs>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#94A3B8" stroke-opacity=".1"/></pattern>
+    <style>
+      .t{font-family:"IBM Plex Mono",monospace;font-size:12px;fill:#94A3B8;letter-spacing:1px}
+      .b{fill:#101827;stroke:#3B82F6;stroke-width:1.6}
+      .c{fill:none;stroke:#06B6D4;stroke-width:1.6}
+    </style>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <text x="24" y="32" class="t">AUTOMATIC AIRCRAFT LANDING GEAR MODEL</text>
+  <text x="24" y="50" class="t" opacity=".7">IR SENSORS · GEARED MOTORS · MECHANICAL AUTOMATION</text>
+
+  <!-- aircraft fuselage -->
+  <path d="M180 150q170 -50 400 0l40 40 -40 40q-230 50 -400 0l-40 -40z" class="b"/>
+  <path d="M240 130l60 -60h80l30 78M430 130l60 -60h60l30 78" fill="#0C1424" stroke="#3B82F6" stroke-width="1.4"/>
+  <text x="360" y="184" text-anchor="middle" class="t">AIRFRAME MODEL</text>
+
+  <!-- gear mechanism -->
+  <path d="M330 230l-30 90m160 -90l30 90" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="330" cy="230" r="14" fill="#0C1424" stroke="#06B6D4" stroke-width="2"/>
+  <circle cx="490" cy="230" r="14" fill="#0C1424" stroke="#06B6D4" stroke-width="2"/>
+  <circle cx="300" cy="320" r="24" fill="none" stroke="#3B82F6" stroke-width="2"/>
+  <circle cx="520" cy="320" r="24" fill="none" stroke="#3B82F6" stroke-width="2"/>
+  <circle cx="300" cy="320" r="7" fill="#06B6D4"/><circle cx="520" cy="320" r="7" fill="#06B6D4"/>
+  <path d="M300 320h220" stroke="#94A3B8" stroke-opacity=".3" stroke-dasharray="6 6"/>
+  <text x="360" y="310" class="t">GEARED MOTOR DRIVE</text>
+
+  <!-- IR sensor -->
+  <rect x="100" y="300" width="90" height="60" rx="8" class="b"/>
+  <path class="c" d="M190 330h50m-120 -8v16m20 -16v16" stroke-linecap="round"/>
+  <text x="100" y="290" class="t">IR SENSOR</text>
+  <path class="c" d="M240 330h30" stroke-dasharray="5 5"/>
+  <text x="580" y="330" class="t">DEPLOY / RETRACT</text>
+</svg>

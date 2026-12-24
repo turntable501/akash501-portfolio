@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Solar powered coral bleaching monitoring system schematic">
+  <defs>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#94A3B8" stroke-opacity=".1"/></pattern>
+    <style>
+      .t{font-family:"IBM Plex Mono",monospace;font-size:12px;fill:#94A3B8;letter-spacing:1px}
+      .b{fill:#101827;stroke:#3B82F6;stroke-width:1.6}
+      .c{fill:none;stroke:#06B6D4;stroke-width:1.6}
+    </style>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <text x="24" y="32" class="t">CORAL BLEACHING MONITORING SYSTEM</text>
+  <text x="24" y="50" class="t" opacity=".7">ESP32 · GPS · CAMERA · SENSORS · SOLAR POWER</text>
+
+  <!-- water line -->
+  <path d="M0 190q40 -12 80 0t80 0 80 0 80 0 80 0 80 0 80 0 80 0 80 0 80 0" fill="none" stroke="#06B6D4" stroke-opacity=".45"/>
+  <text x="24" y="180" class="t">SURFACE</text>
+
+  <!-- buoy -->
+  <rect class="b" x="360" y="150" width="90" height="60" rx="10"/>
+  <text x="405" y="187" text-anchor="middle" class="t">ESP32</text>
+  <path class="c" d="M405 150v-30m-16 0h32" />
+  <circle cx="405" cy="116" r="6" fill="#06B6D4"/>
+  <!-- solar panel -->
+  <path d="M330 132l40 -26 70 0 40 26z" fill="#0C1424" stroke="#3B82F6" stroke-width="1.6"/>
+  <path d="M352 122l70 0m-56 -10l70 0m-84 20l70 0" stroke="#06B6D4" stroke-opacity=".45"/>
+  <text x="330" y="96" class="t">SOLAR</text>
+  <!-- camera -->
+  <rect x="452" y="158" width="38" height="30" rx="5" fill="#0C1424" stroke="#06B6D4"/>
+  <circle cx="471" cy="173" r="8" fill="none" stroke="#06B6D4"/><circle cx="471" cy="173" r="3" fill="#06B6D4"/>
+  <text x="452" y="150" class="t">CAM</text>
+  <!-- underwater sensor line -->
+  <path class="c" d="M405 210v120" stroke-dasharray="5 5"/>
+  <circle cx="405" cy="330" r="14" fill="#0C1424" stroke="#3B82F6"/>
+  <path class="c" d="M405 344v22m-34 -22v14m68 -14v14" />
+  <text x="424" y="334" class="t">SENSORS</text>
+  <!-- coral -->
+  <path d="M300 388v-26m0 12l-14 -18m14 10l16 -22m-16 12v-18M340 390v-30m0 14l-12 -16m12 8l14 -20" fill="none" stroke="#06B6D4" stroke-width="2" stroke-linecap="round"/>
+  <path d="M0 388h800" stroke="#94A3B8" stroke-opacity=".25"/>
+  <!-- gps satellite -->
+  <path d="M600 92l16 -12 14 12 -14 12z" fill="none" stroke="#3B82F6"/>
+  <path class="c" d="M608 100l-40 40M628 100l24 40" stroke-dasharray="4 5"/>
+  <text x="600" y="72" class="t">GPS</text>
+</svg>
